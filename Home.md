@@ -32,7 +32,7 @@ VRPhotoStacker_Setup.exe をダブルクリック
 1. 整理後の画像の保存先を指定
 2. アーカイブの設定
 
-## PL
+## LP
 [公式マニュアル](https://rio-jp.github.io/VRCPhotoStacker/)
 
 ## ライセンス
